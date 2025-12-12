@@ -1,2 +1,9 @@
-# microsoft-azure-localizando-servicos-por-categoria
-Este repositório contém o resumo das lições aprendidas durante o desenvolvimento do lab na DIO
+# Microsoft Azure - Localizando Serviços por Categoria
+
+O Microsoft Azure é uma plataforma de nuvem que oferece uma ampla variedade de serviços agrupados em categorias para facilitar a escolha e o gerenciamento. A primeira categoria é Computação, que inclui recursos para executar aplicações e processos, como Máquinas Virtuais, que fornecem infraestrutura como serviço, App Services para hospedar aplicativos web e Azure Functions, que permitem computação sem servidor. Em seguida, temos Rede, responsável por conectividade e segurança, oferecendo serviços como Virtual Network para criar redes privadas, Load Balancer para distribuir tráfego e VPN Gateway para conexões seguras entre ambientes locais e a nuvem.
+
+Outra categoria essencial é Armazenamento, voltada para dados estruturados e não estruturados, com opções como Blob Storage para arquivos e objetos, Disk Storage para discos de máquinas virtuais e File Storage para compartilhamento de arquivos. Já em Banco de Dados, o Azure disponibiliza soluções gerenciadas para dados relacionais e NoSQL, como Azure SQL Database, Cosmos DB e serviços para MySQL e PostgreSQL. A categoria Identidade e Segurança garante controle de acesso e proteção, com ferramentas como Azure Active Directory para gerenciamento de identidade, Key Vault para armazenamento seguro de chaves e o Security Center para monitoramento.
+
+O Azure também oferece recursos avançados em Inteligência Artificial e Machine Learning, com serviços como Cognitive Services, que fornecem APIs para visão, fala e linguagem, e Azure Machine Learning para criação e implantação de modelos. Para equipes de desenvolvimento, a categoria DevOps disponibiliza ferramentas como Azure DevOps e GitHub Actions, que facilitam integração e entrega contínua. Por fim, temos Monitoramento e Gerenciamento, que inclui soluções como Azure Monitor para métricas e logs e Log Analytics para análise detalhada.
+
+Além dessas, existem outras categorias importantes, como IoT, Análise de Dados e Governança, que ampliam as possibilidades da nuvem. Cada categoria atende a diferentes necessidades, permitindo que empresas construam soluções escaláveis, seguras e inteligentes.
